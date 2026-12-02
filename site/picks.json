@@ -1,106 +1,106 @@
 {
-  "generated": "2026-11-25",
-  "week": "Week 12 — 2026 NFL Season",
-  "status": "week_12_editorial_draft_three_straights_two_two_leg_parlays",
-  "source_lines": "User-provided MyBookie screenshots, November 25, 2026; static snapshot.",
+  "generated": "2026-12-02",
+  "week": "Week 13 — 2026 NFL Season",
+  "status": "week_13_editorial_draft_three_straights_two_two_leg_parlays",
+  "source_lines": "User-provided BetUS screenshots, December 2, 2026; static snapshot.",
   "methodology": "Three straight selections and two independent two-leg moneyline parlays. Confidence is editorial, not calibrated probability.",
   "picks": [
     {
-      "matchup": "Green Bay Packers at Los Angeles Rams",
-      "pick": "Los Angeles Rams -2.5",
-      "line": "-110",
-      "type": "spread",
-      "confidence": 3,
-      "buzz_score": 4,
-      "analysis": "Matthew Stafford faces a Green Bay team whose Jordan Love ranks third in passing yards entering Week 12. Myles Garrett offers Los Angeles a potential pressure advantage, but Steve Avila and Coleman Shelton are out, making protection a major concern. Both clubs are 6-4. A field-goal Rams victory covers -2.5; the injury uncertainty limits confidence.",
-      "home": "Los Angeles Rams",
-      "away": "Green Bay Packers",
-      "homeColor": "#003594",
-      "awayColor": "#203731",
-      "current_context": {
-        "key_news": [
-          "User-provided MyBookie screenshots, November 25, 2026; static snapshot."
-        ],
-        "injuries": [
-          "Avila and Shelton out; Micah Parsons listed questionable in NFL injury report."
-        ],
-        "starter_status": [
-          "Confirm final starters before kickoff."
-        ],
-        "coaching_notes": [],
-        "situational_edge": [
-          "-2.5 at -110 or better"
-        ]
-      },
-      "playable_line": "-2.5 at -110 or better",
-      "risks": [
-        "Injury uncertainty",
-        "Price and matchup risk"
-      ],
-      "publication_status": "editorial_draft_pending_final_roster_and_price_check"
-    },
-    {
-      "matchup": "Chicago Bears at Detroit Lions",
-      "pick": "Chicago Bears -1",
-      "line": "-110",
-      "type": "spread",
-      "confidence": 4,
-      "buzz_score": 4,
-      "analysis": "Chicago and Detroit enter 8-2, with five and six consecutive wins respectively. Caleb Williams has thrown multiple touchdown passes in each of his four starts against Detroit. His mobility offers a way to extend drives, but Jared Goff has a strong Thanksgiving record and Jahmyr Gibbs is a major threat. At -1, any Chicago victory by two or more covers.",
-      "home": "Detroit Lions",
-      "away": "Chicago Bears",
-      "homeColor": "#0076B6",
-      "awayColor": "#0B162A",
-      "current_context": {
-        "key_news": [
-          "User-provided MyBookie screenshots, November 25, 2026; static snapshot."
-        ],
-        "injuries": [
-          "Final Thanksgiving injury designations require confirmation."
-        ],
-        "starter_status": [
-          "Confirm final starters before kickoff."
-        ],
-        "coaching_notes": [],
-        "situational_edge": [
-          "-1 at -110 or better"
-        ]
-      },
-      "playable_line": "-1 at -110 or better",
-      "risks": [
-        "Injury uncertainty",
-        "Price and matchup risk"
-      ],
-      "publication_status": "editorial_draft_pending_final_roster_and_price_check"
-    },
-    {
-      "matchup": "Atlanta Falcons at Minnesota Vikings",
-      "pick": "Atlanta Falcons +7",
-      "line": "-120",
+      "matchup": "Jacksonville Jaguars at Chicago Bears",
+      "pick": "Jacksonville Jaguars +3.5",
+      "line": "-115",
       "type": "spread",
       "confidence": 3,
       "buzz_score": 3,
-      "analysis": "Minnesota scored only 10 points against San Francisco last week. Atlanta can use Bijan Robinson to sustain possessions and reduce the number of opportunities for Minnesota to build a large lead. The full touchdown provides a push on a seven-point loss, but Atlanta enters 3-7 and has lost five of its last six. The -120 price and Sunday availability uncertainty make this a measured lean.",
-      "home": "Minnesota Vikings",
-      "away": "Atlanta Falcons",
-      "homeColor": "#4F2683",
-      "awayColor": "#A71930",
+      "analysis": "Jacksonville won 37–20 last week while Chicago surrendered 549 yards against Detroit. The extra half-point above three is useful in a close game, although Chicago has extra rest.",
+      "home": "Chicago Bears",
+      "away": "Jacksonville Jaguars",
+      "homeColor": "#0B162A",
+      "awayColor": "#006778",
       "current_context": {
         "key_news": [
-          "User-provided MyBookie screenshots, November 25, 2026; static snapshot."
+          "User-provided BetUS screenshots, December 2, 2026; static snapshot."
         ],
         "injuries": [
-          "Sunday final injury reports pending."
+          "Walker Little and Jarrian Jones out for season; Colston Loveland knee status uncertain."
         ],
         "starter_status": [
           "Confirm final starters before kickoff."
         ],
         "coaching_notes": [],
         "situational_edge": [
-          "+7 at -120 or better"
+          "Jacksonville Jaguars +3.5 at -115 or better"
         ]
       },
-      "playable_line": "+7 at -120 or better",
+      "playable_line": "Jacksonville Jaguars +3.5 at -115 or better",
+      "risks": [
+        "Injury uncertainty",
+        "Price and matchup risk"
+      ],
+      "publication_status": "editorial_draft_pending_final_roster_and_price_check"
+    },
+    {
+      "matchup": "Detroit Lions at Atlanta Falcons",
+      "pick": "Under 55",
+      "line": "-110",
+      "type": "total",
+      "confidence": 3,
+      "buzz_score": 3,
+      "analysis": "Detroit and Atlanta face a high total. Atlanta averages 19.5 points per game; the independent Covers projection totals 51. Detroit’s explosive offense and defensive inconsistency remain risks.",
+      "home": "Atlanta Falcons",
+      "away": "Detroit Lions",
+      "homeColor": "#A71930",
+      "awayColor": "#0076B6",
+      "current_context": {
+        "key_news": [
+          "User-provided BetUS screenshots, December 2, 2026; static snapshot."
+        ],
+        "injuries": [
+          "Final injury reports pending."
+        ],
+        "starter_status": [
+          "Confirm final starters before kickoff."
+        ],
+        "coaching_notes": [],
+        "situational_edge": [
+          "Under 55 at -110 or better"
+        ]
+      },
+      "playable_line": "Under 55 at -110 or better",
+      "risks": [
+        "Injury uncertainty",
+        "Price and matchup risk"
+      ],
+      "publication_status": "editorial_draft_pending_final_roster_and_price_check"
+    },
+    {
+      "matchup": "Miami Dolphins at Denver Broncos",
+      "pick": "Miami Dolphins +16.5",
+      "line": "-110",
+      "type": "spread",
+      "confidence": 3,
+      "buzz_score": 3,
+      "analysis": "The large cushion is two points above the BetMGM line reported December 1. With a total of 36, Denver must win by a substantial margin to cover. Miami’s weak offense is a major risk.",
+      "home": "Denver Broncos",
+      "away": "Miami Dolphins",
+      "homeColor": "#FB4F14",
+      "awayColor": "#008E97",
+      "current_context": {
+        "key_news": [
+          "User-provided BetUS screenshots, December 2, 2026; static snapshot."
+        ],
+        "injuries": [
+          "Final quarterback and injury status pending."
+        ],
+        "starter_status": [
+          "Confirm final starters before kickoff."
+        ],
+        "coaching_notes": [],
+        "situational_edge": [
+          "Miami Dolphins +16.5 at -110 or better"
+        ]
+      },
+      "playable_line": "Miami Dolphins +16.5 at -110 or better",
       "risks": [
         "Injury uncertainty",
         "Price and matchup risk"
@@ -108,67 +108,72 @@
       "publication_status": "editorial_draft_pending_final_roster_and_price_check"
     }
   ],
-  "watchlist": [],
+  "watchlist": [
+    "Chiefs at Rams: monitor final offensive-line availability; no Thursday selection at current price."
+  ],
   "review_required": [
-    "Confirm final starters, injuries and current prices before kickoff; Sunday injury reports remain incomplete."
+    "Confirm final starters, injuries and current BetUS prices before kickoff.",
+    "Verify screenshot provider attribution before publication."
   ],
   "sources": [
-    "User-provided MyBookie screenshots, November 25, 2026; static snapshot.",
-    "https://www.nfl.com/news/nfl-week-12-injury-report-2026-season",
-    "https://media.nfl.com/content/dam/communications/football-communications/2026/weekly-preview/11%2024%2026%20Week%2012%20NFL%20Preview.pdf"
+    "User-provided BetUS screenshots, December 2, 2026; static snapshot.",
+    "https://www.covers.com/nfl/ai-predictions-week-13-2026",
+    "https://www.rotowire.com/football/article/nfl-week-13-odds-biggest-line-moves-betting-splits-and-key-injuries-149550",
+    "https://nfllines.com/week/2026/13/",
+    "https://www.chiefs.com/news/week-13-injury-report-chiefs-vs-rams-2026"
   ],
   "buzz_note": "Editorial selections; positive expected value has not been established.",
-  "last_reviewed": "2026-11-25",
+  "last_reviewed": "2026-12-02",
   "parlays": [
     {
       "id": "parlay_1",
-      "label": "Holiday moneyline parlay — Cowboys + Broncos",
+      "label": "Sunday moneyline parlay — 49ers + Bengals",
       "type": "parlay",
       "legs": [
         {
-          "matchup": "Philadelphia Eagles at Dallas Cowboys",
-          "pick": "Dallas Cowboys moneyline",
-          "line": "-459",
-          "analysis": "Dak Prescott and Dallas scored 51 last week; the moneyline avoids needing a nine-point margin."
+          "matchup": "San Francisco 49ers at New York Giants",
+          "pick": "San Francisco 49ers moneyline",
+          "line": "-290",
+          "analysis": "San Francisco enters 10–1 and averages 30.5 points per game; road upset remains possible."
         },
         {
-          "matchup": "Denver Broncos at Pittsburgh Steelers",
-          "pick": "Denver Broncos moneyline",
-          "line": "-200",
-          "analysis": "Bo Nix and Denver face Pittsburgh on the road; the moneyline avoids laying 3.5, but the price has risen to -200."
+          "matchup": "Cincinnati Bengals at Cleveland Browns",
+          "pick": "Cincinnati Bengals moneyline",
+          "line": "-320",
+          "analysis": "Cincinnati has a scoring advantage over Cleveland; monitor Joe Burrow’s ankle."
         }
       ],
-      "estimated_combined_american_odds": -121,
+      "estimated_combined_american_odds": -131,
       "confidence": 3,
-      "analysis": "Two separate holiday games, with no spread to cover. Denver’s road matchup is the more demanding leg; Dallas still faces divisional upset risk.",
+      "analysis": "Two independent games, both favorites must win; no spread margin required.",
       "publication_status": "editorial_draft_pending_final_roster_and_price_check",
-      "risk_note": "Two legs must both win. Parlay pricing is not evidence of positive expected value.",
-      "odds_source": "User-provided MyBookie screenshots, November 25, 2026; static snapshot."
+      "risk_note": "Both legs must win. Positive expected value has not been established.",
+      "odds_source": "User-provided BetUS screenshots, December 2, 2026; static snapshot."
     },
     {
       "id": "parlay_2",
-      "label": "Sunday moneyline parlay — Giants + Jets",
+      "label": "Sunday moneyline parlay — Lions + Vikings",
       "type": "parlay",
       "legs": [
         {
-          "matchup": "New York Giants at Indianapolis Colts",
-          "pick": "New York Giants moneyline",
-          "line": "-290",
-          "analysis": "New York beat Jacksonville 23–18 last week; Indianapolis scored three against Houston."
+          "matchup": "Detroit Lions at Atlanta Falcons",
+          "pick": "Detroit Lions moneyline",
+          "line": "-250",
+          "analysis": "Detroit averages 29.4 points versus Atlanta’s 19.5; defensive volatility remains."
         },
         {
-          "matchup": "New York Jets at Miami Dolphins",
-          "pick": "New York Jets moneyline",
-          "line": "-208",
-          "analysis": "The Jets beat the Chargers 27–24 last week; Miami scored nine against Buffalo."
+          "matchup": "Carolina Panthers at Minnesota Vikings",
+          "pick": "Minnesota Vikings moneyline",
+          "line": "-280",
+          "analysis": "Minnesota allows 15.9 points per game; Carolina comes off a strong road win."
         }
       ],
-      "estimated_combined_american_odds": -101,
+      "estimated_combined_american_odds": -111,
       "confidence": 3,
-      "analysis": "Both selections avoid spread margins, but both favorites are on the road. Divisional volatility in Miami and Indianapolis’ ability to rebound are the main risks.",
+      "analysis": "Two independent games, both favorites must win; no spread margin required.",
       "publication_status": "editorial_draft_pending_final_roster_and_price_check",
-      "risk_note": "Two legs must both win. Parlay pricing is not evidence of positive expected value.",
-      "odds_source": "User-provided MyBookie screenshots, November 25, 2026; static snapshot."
+      "risk_note": "Both legs must win. Positive expected value has not been established.",
+      "odds_source": "User-provided BetUS screenshots, December 2, 2026; static snapshot."
     }
   ]
 }
