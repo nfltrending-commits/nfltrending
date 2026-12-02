@@ -1,204 +1,15 @@
 [
   {
-    "id": "09d28240-fedc-5650-82ef-fb7cfa2a8754",
+    "id": "19608467-df8e-5f8f-887b-0c8fcfc32d8f",
     "sport_key": "americanfootball_nfl",
     "sport_title": "NFL",
-    "commence_time": "2026-11-26T01:00:00Z",
+    "commence_time": "2026-12-04T01:15:00Z",
     "home_team": "Los Angeles Rams",
-    "away_team": "Green Bay Packers",
-    "bookmakers": [
-      {
-        "key": "mybookieag",
-        "title": "MyBookie.ag",
-        "last_update": null,
-        "markets": [
-          {
-            "key": "h2h",
-            "last_update": null,
-            "outcomes": [
-              {
-                "name": "Green Bay Packers",
-                "price": 121
-              },
-              {
-                "name": "Los Angeles Rams",
-                "price": -142
-              }
-            ]
-          },
-          {
-            "key": "spreads",
-            "last_update": null,
-            "outcomes": [
-              {
-                "name": "Green Bay Packers",
-                "price": -110,
-                "point": 2.5
-              },
-              {
-                "name": "Los Angeles Rams",
-                "price": -110,
-                "point": -2.5
-              }
-            ]
-          },
-          {
-            "key": "totals",
-            "last_update": null,
-            "outcomes": [
-              {
-                "name": "Over",
-                "price": -110,
-                "point": 43.5
-              },
-              {
-                "name": "Under",
-                "price": -110,
-                "point": 43.5
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "0d0dc66c-b788-520a-802c-0413282478b1",
-    "sport_key": "americanfootball_nfl",
-    "sport_title": "NFL",
-    "commence_time": "2026-11-26T18:00:00Z",
-    "home_team": "Detroit Lions",
-    "away_team": "Chicago Bears",
-    "bookmakers": [
-      {
-        "key": "mybookieag",
-        "title": "MyBookie.ag",
-        "last_update": null,
-        "markets": [
-          {
-            "key": "h2h",
-            "last_update": null,
-            "outcomes": [
-              {
-                "name": "Chicago Bears",
-                "price": -123
-              },
-              {
-                "name": "Detroit Lions",
-                "price": 100
-              }
-            ]
-          },
-          {
-            "key": "spreads",
-            "last_update": null,
-            "outcomes": [
-              {
-                "name": "Chicago Bears",
-                "price": -110,
-                "point": -1
-              },
-              {
-                "name": "Detroit Lions",
-                "price": -110,
-                "point": 1
-              }
-            ]
-          },
-          {
-            "key": "totals",
-            "last_update": null,
-            "outcomes": [
-              {
-                "name": "Over",
-                "price": -110,
-                "point": 55.5
-              },
-              {
-                "name": "Under",
-                "price": -110,
-                "point": 55.5
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "b1ef5047-9df7-5a37-ad8a-b65956e35d46",
-    "sport_key": "americanfootball_nfl",
-    "sport_title": "NFL",
-    "commence_time": "2026-11-26T21:30:00Z",
-    "home_team": "Dallas Cowboys",
-    "away_team": "Philadelphia Eagles",
-    "bookmakers": [
-      {
-        "key": "mybookieag",
-        "title": "MyBookie.ag",
-        "last_update": null,
-        "markets": [
-          {
-            "key": "h2h",
-            "last_update": null,
-            "outcomes": [
-              {
-                "name": "Philadelphia Eagles",
-                "price": 345
-              },
-              {
-                "name": "Dallas Cowboys",
-                "price": -459
-              }
-            ]
-          },
-          {
-            "key": "spreads",
-            "last_update": null,
-            "outcomes": [
-              {
-                "name": "Philadelphia Eagles",
-                "price": -110,
-                "point": 9
-              },
-              {
-                "name": "Dallas Cowboys",
-                "price": -110,
-                "point": -9
-              }
-            ]
-          },
-          {
-            "key": "totals",
-            "last_update": null,
-            "outcomes": [
-              {
-                "name": "Over",
-                "price": -110,
-                "point": 48
-              },
-              {
-                "name": "Under",
-                "price": -110,
-                "point": 48
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "8f28e737-cc07-5334-9553-1af26bd1ae63",
-    "sport_key": "americanfootball_nfl",
-    "sport_title": "NFL",
-    "commence_time": "2026-11-27T01:20:00Z",
-    "home_team": "Buffalo Bills",
     "away_team": "Kansas City Chiefs",
     "bookmakers": [
       {
-        "key": "mybookieag",
-        "title": "MyBookie.ag",
+        "key": "betus",
+        "title": "BetUS",
         "last_update": null,
         "markets": [
           {
@@ -207,11 +18,11 @@
             "outcomes": [
               {
                 "name": "Kansas City Chiefs",
-                "price": 125
+                "price": -135
               },
               {
-                "name": "Buffalo Bills",
-                "price": -153
+                "name": "Los Angeles Rams",
+                "price": 115
               }
             ]
           },
@@ -221,13 +32,13 @@
             "outcomes": [
               {
                 "name": "Kansas City Chiefs",
-                "price": 100,
-                "point": 2.5
+                "price": -110,
+                "point": -2
               },
               {
-                "name": "Buffalo Bills",
-                "price": -120,
-                "point": -2.5
+                "name": "Los Angeles Rams",
+                "price": -110,
+                "point": 2
               }
             ]
           },
@@ -238,12 +49,12 @@
               {
                 "name": "Over",
                 "price": -110,
-                "point": 46.5
+                "point": 43
               },
               {
                 "name": "Under",
                 "price": -110,
-                "point": 46.5
+                "point": 43
               }
             ]
           }
@@ -252,16 +63,16 @@
     ]
   },
   {
-    "id": "4050d044-2867-51a7-b0af-0cb15ea5a17d",
+    "id": "2ad65330-3560-56c6-a4cb-2712c2ed9f9d",
     "sport_key": "americanfootball_nfl",
     "sport_title": "NFL",
-    "commence_time": "2026-11-27T20:00:00Z",
-    "home_team": "Pittsburgh Steelers",
-    "away_team": "Denver Broncos",
+    "commence_time": "2026-12-06T18:00:00Z",
+    "home_team": "Tampa Bay Buccaneers",
+    "away_team": "Los Angeles Chargers",
     "bookmakers": [
       {
-        "key": "mybookieag",
-        "title": "MyBookie.ag",
+        "key": "betus",
+        "title": "BetUS",
         "last_update": null,
         "markets": [
           {
@@ -269,12 +80,12 @@
             "last_update": null,
             "outcomes": [
               {
-                "name": "Denver Broncos",
-                "price": -200
+                "name": "Los Angeles Chargers",
+                "price": 275
               },
               {
-                "name": "Pittsburgh Steelers",
-                "price": 161
+                "name": "Tampa Bay Buccaneers",
+                "price": -340
               }
             ]
           },
@@ -283,265 +94,13 @@
             "last_update": null,
             "outcomes": [
               {
-                "name": "Denver Broncos",
+                "name": "Los Angeles Chargers",
                 "price": -110,
-                "point": -3.5
-              },
-              {
-                "name": "Pittsburgh Steelers",
-                "price": -110,
-                "point": 3.5
-              }
-            ]
-          },
-          {
-            "key": "totals",
-            "last_update": null,
-            "outcomes": [
-              {
-                "name": "Over",
-                "price": -110,
-                "point": 36.5
-              },
-              {
-                "name": "Under",
-                "price": -110,
-                "point": 36.5
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "8e7e576a-1c84-545c-8abe-e5b11f661eda",
-    "sport_key": "americanfootball_nfl",
-    "sport_title": "NFL",
-    "commence_time": "2026-11-29T18:00:00Z",
-    "home_team": "Indianapolis Colts",
-    "away_team": "New York Giants",
-    "bookmakers": [
-      {
-        "key": "mybookieag",
-        "title": "MyBookie.ag",
-        "last_update": null,
-        "markets": [
-          {
-            "key": "h2h",
-            "last_update": null,
-            "outcomes": [
-              {
-                "name": "New York Giants",
-                "price": -290
-              },
-              {
-                "name": "Indianapolis Colts",
-                "price": 226
-              }
-            ]
-          },
-          {
-            "key": "spreads",
-            "last_update": null,
-            "outcomes": [
-              {
-                "name": "New York Giants",
-                "price": -110,
-                "point": -6
-              },
-              {
-                "name": "Indianapolis Colts",
-                "price": -110,
-                "point": 6
-              }
-            ]
-          },
-          {
-            "key": "totals",
-            "last_update": null,
-            "outcomes": [
-              {
-                "name": "Over",
-                "price": -110,
-                "point": 41.5
-              },
-              {
-                "name": "Under",
-                "price": -110,
-                "point": 41.5
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "202b1b84-c7b9-5a6b-a3a8-b3f8abee36ff",
-    "sport_key": "americanfootball_nfl",
-    "sport_title": "NFL",
-    "commence_time": "2026-11-29T18:00:00Z",
-    "home_team": "Cincinnati Bengals",
-    "away_team": "New Orleans Saints",
-    "bookmakers": [
-      {
-        "key": "mybookieag",
-        "title": "MyBookie.ag",
-        "last_update": null,
-        "markets": [
-          {
-            "key": "h2h",
-            "last_update": null,
-            "outcomes": [
-              {
-                "name": "New Orleans Saints",
-                "price": 398
-              },
-              {
-                "name": "Cincinnati Bengals",
-                "price": -566
-              }
-            ]
-          },
-          {
-            "key": "spreads",
-            "last_update": null,
-            "outcomes": [
-              {
-                "name": "New Orleans Saints",
-                "price": -110,
-                "point": 10
-              },
-              {
-                "name": "Cincinnati Bengals",
-                "price": -110,
-                "point": -10
-              }
-            ]
-          },
-          {
-            "key": "totals",
-            "last_update": null,
-            "outcomes": [
-              {
-                "name": "Over",
-                "price": -110,
-                "point": 49.5
-              },
-              {
-                "name": "Under",
-                "price": -110,
-                "point": 49.5
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "8678d948-9b32-5563-9cc6-456f30e58fb4",
-    "sport_key": "americanfootball_nfl",
-    "sport_title": "NFL",
-    "commence_time": "2026-11-29T18:00:00Z",
-    "home_team": "Jacksonville Jaguars",
-    "away_team": "Tennessee Titans",
-    "bookmakers": [
-      {
-        "key": "mybookieag",
-        "title": "MyBookie.ag",
-        "last_update": null,
-        "markets": [
-          {
-            "key": "h2h",
-            "last_update": null,
-            "outcomes": [
-              {
-                "name": "Tennessee Titans",
-                "price": 730
-              },
-              {
-                "name": "Jacksonville Jaguars",
-                "price": -1299
-              }
-            ]
-          },
-          {
-            "key": "spreads",
-            "last_update": null,
-            "outcomes": [
-              {
-                "name": "Tennessee Titans",
-                "price": -110,
-                "point": 14.5
-              },
-              {
-                "name": "Jacksonville Jaguars",
-                "price": -110,
-                "point": -14.5
-              }
-            ]
-          },
-          {
-            "key": "totals",
-            "last_update": null,
-            "outcomes": [
-              {
-                "name": "Over",
-                "price": -110,
-                "point": 48
-              },
-              {
-                "name": "Under",
-                "price": -110,
-                "point": 48
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "d56a3cbd-f6a5-5914-a3ce-b7cde90a4489",
-    "sport_key": "americanfootball_nfl",
-    "sport_title": "NFL",
-    "commence_time": "2026-11-29T18:00:00Z",
-    "home_team": "Minnesota Vikings",
-    "away_team": "Atlanta Falcons",
-    "bookmakers": [
-      {
-        "key": "mybookieag",
-        "title": "MyBookie.ag",
-        "last_update": null,
-        "markets": [
-          {
-            "key": "h2h",
-            "last_update": null,
-            "outcomes": [
-              {
-                "name": "Atlanta Falcons",
-                "price": 250
-              },
-              {
-                "name": "Minnesota Vikings",
-                "price": -330
-              }
-            ]
-          },
-          {
-            "key": "spreads",
-            "last_update": null,
-            "outcomes": [
-              {
-                "name": "Atlanta Falcons",
-                "price": -120,
                 "point": 7
               },
               {
-                "name": "Minnesota Vikings",
-                "price": 100,
+                "name": "Tampa Bay Buccaneers",
+                "price": -110,
                 "point": -7
               }
             ]
@@ -553,12 +112,12 @@
               {
                 "name": "Over",
                 "price": -110,
-                "point": 41.5
+                "point": 40.5
               },
               {
                 "name": "Under",
                 "price": -110,
-                "point": 41.5
+                "point": 40.5
               }
             ]
           }
@@ -567,16 +126,16 @@
     ]
   },
   {
-    "id": "305e3fce-bb73-5c0b-beec-e20d215c4beb",
+    "id": "69bc2643-107e-5c3d-a9ef-4436aca0dce0",
     "sport_key": "americanfootball_nfl",
     "sport_title": "NFL",
-    "commence_time": "2026-11-29T18:00:00Z",
-    "home_team": "Miami Dolphins",
-    "away_team": "New York Jets",
+    "commence_time": "2026-12-06T18:00:00Z",
+    "home_team": "New York Giants",
+    "away_team": "San Francisco 49ers",
     "bookmakers": [
       {
-        "key": "mybookieag",
-        "title": "MyBookie.ag",
+        "key": "betus",
+        "title": "BetUS",
         "last_update": null,
         "markets": [
           {
@@ -584,12 +143,12 @@
             "last_update": null,
             "outcomes": [
               {
-                "name": "New York Jets",
-                "price": -208
+                "name": "San Francisco 49ers",
+                "price": -290
               },
               {
-                "name": "Miami Dolphins",
-                "price": 166
+                "name": "New York Giants",
+                "price": 240
               }
             ]
           },
@@ -598,14 +157,14 @@
             "last_update": null,
             "outcomes": [
               {
-                "name": "New York Jets",
+                "name": "San Francisco 49ers",
                 "price": -110,
-                "point": -3.5
+                "point": -6.5
               },
               {
-                "name": "Miami Dolphins",
+                "name": "New York Giants",
                 "price": -110,
-                "point": 3.5
+                "point": 6.5
               }
             ]
           },
@@ -616,12 +175,705 @@
               {
                 "name": "Over",
                 "price": -110,
-                "point": 40.5
+                "point": 46
               },
               {
                 "name": "Under",
                 "price": -110,
-                "point": 40.5
+                "point": 46
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f1b717f1-9b0f-5373-997c-d45151c691a7",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-06T18:00:00Z",
+    "home_team": "Chicago Bears",
+    "away_team": "Jacksonville Jaguars",
+    "bookmakers": [
+      {
+        "key": "betus",
+        "title": "BetUS",
+        "last_update": null,
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": null,
+            "outcomes": [
+              {
+                "name": "Jacksonville Jaguars",
+                "price": 163
+              },
+              {
+                "name": "Chicago Bears",
+                "price": -190
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": null,
+            "outcomes": [
+              {
+                "name": "Jacksonville Jaguars",
+                "price": -115,
+                "point": 3.5
+              },
+              {
+                "name": "Chicago Bears",
+                "price": -105,
+                "point": -3.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": null,
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -110,
+                "point": 46
+              },
+              {
+                "name": "Under",
+                "price": -110,
+                "point": 46
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "53a9b012-2826-52be-9673-356ad3f8746f",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-06T18:00:00Z",
+    "home_team": "New Orleans Saints",
+    "away_team": "Green Bay Packers",
+    "bookmakers": [
+      {
+        "key": "betus",
+        "title": "BetUS",
+        "last_update": null,
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": null,
+            "outcomes": [
+              {
+                "name": "Green Bay Packers",
+                "price": -320
+              },
+              {
+                "name": "New Orleans Saints",
+                "price": 260
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": null,
+            "outcomes": [
+              {
+                "name": "Green Bay Packers",
+                "price": -110,
+                "point": -6.5
+              },
+              {
+                "name": "New Orleans Saints",
+                "price": -110,
+                "point": 6.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": null,
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -110,
+                "point": 43.5
+              },
+              {
+                "name": "Under",
+                "price": -110,
+                "point": 43.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "853cf554-152c-5d44-a614-7729702759f2",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-06T18:00:00Z",
+    "home_team": "Atlanta Falcons",
+    "away_team": "Detroit Lions",
+    "bookmakers": [
+      {
+        "key": "betus",
+        "title": "BetUS",
+        "last_update": null,
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": null,
+            "outcomes": [
+              {
+                "name": "Detroit Lions",
+                "price": -250
+              },
+              {
+                "name": "Atlanta Falcons",
+                "price": 210
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": null,
+            "outcomes": [
+              {
+                "name": "Detroit Lions",
+                "price": -115,
+                "point": -5.5
+              },
+              {
+                "name": "Atlanta Falcons",
+                "price": -105,
+                "point": 5.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": null,
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -110,
+                "point": 55
+              },
+              {
+                "name": "Under",
+                "price": -110,
+                "point": 55
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6abc5ab0-ec1f-54a7-877d-c4f90594712f",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-06T18:00:00Z",
+    "home_team": "Cleveland Browns",
+    "away_team": "Cincinnati Bengals",
+    "bookmakers": [
+      {
+        "key": "betus",
+        "title": "BetUS",
+        "last_update": null,
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": null,
+            "outcomes": [
+              {
+                "name": "Cincinnati Bengals",
+                "price": -320
+              },
+              {
+                "name": "Cleveland Browns",
+                "price": 260
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": null,
+            "outcomes": [
+              {
+                "name": "Cincinnati Bengals",
+                "price": -110,
+                "point": -6.5
+              },
+              {
+                "name": "Cleveland Browns",
+                "price": -110,
+                "point": 6.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": null,
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -110,
+                "point": 42
+              },
+              {
+                "name": "Under",
+                "price": -110,
+                "point": 42
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b28e06be-5260-5efe-ae14-ccaf431798b4",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-06T18:00:00Z",
+    "home_team": "Tennessee Titans",
+    "away_team": "Washington Commanders",
+    "bookmakers": [
+      {
+        "key": "betus",
+        "title": "BetUS",
+        "last_update": null,
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": null,
+            "outcomes": [
+              {
+                "name": "Washington Commanders",
+                "price": -230
+              },
+              {
+                "name": "Tennessee Titans",
+                "price": 195
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": null,
+            "outcomes": [
+              {
+                "name": "Washington Commanders",
+                "price": -105,
+                "point": -4.5
+              },
+              {
+                "name": "Tennessee Titans",
+                "price": -115,
+                "point": 4.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": null,
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -110,
+                "point": 44.5
+              },
+              {
+                "name": "Under",
+                "price": -110,
+                "point": 44.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4a8b18bd-13bd-5e35-9d10-403c9be57a95",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-06T21:05:00Z",
+    "home_team": "Denver Broncos",
+    "away_team": "Miami Dolphins",
+    "bookmakers": [
+      {
+        "key": "betus",
+        "title": "BetUS",
+        "last_update": null,
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": null,
+            "outcomes": [
+              {
+                "name": "Miami Dolphins",
+                "price": 950
+              },
+              {
+                "name": "Denver Broncos",
+                "price": -1700
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": null,
+            "outcomes": [
+              {
+                "name": "Miami Dolphins",
+                "price": -110,
+                "point": 16.5
+              },
+              {
+                "name": "Denver Broncos",
+                "price": -110,
+                "point": -16.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": null,
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -110,
+                "point": 36
+              },
+              {
+                "name": "Under",
+                "price": -110,
+                "point": 36
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e770e438-caf9-523b-b385-8ce21cc76265",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-06T21:05:00Z",
+    "home_team": "Arizona Cardinals",
+    "away_team": "Philadelphia Eagles",
+    "bookmakers": [
+      {
+        "key": "betus",
+        "title": "BetUS",
+        "last_update": null,
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": null,
+            "outcomes": [
+              {
+                "name": "Philadelphia Eagles",
+                "price": -230
+              },
+              {
+                "name": "Arizona Cardinals",
+                "price": 195
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": null,
+            "outcomes": [
+              {
+                "name": "Philadelphia Eagles",
+                "price": -110,
+                "point": -4.5
+              },
+              {
+                "name": "Arizona Cardinals",
+                "price": -110,
+                "point": 4.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": null,
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -110,
+                "point": 38
+              },
+              {
+                "name": "Under",
+                "price": -110,
+                "point": 38
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "076623e4-d3d4-58eb-a06a-99cf5b05d31b",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-06T21:25:00Z",
+    "home_team": "New England Patriots",
+    "away_team": "Buffalo Bills",
+    "bookmakers": [
+      {
+        "key": "betus",
+        "title": "BetUS",
+        "last_update": null,
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": null,
+            "outcomes": [
+              {
+                "name": "Buffalo Bills",
+                "price": -470
+              },
+              {
+                "name": "New England Patriots",
+                "price": 370
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": null,
+            "outcomes": [
+              {
+                "name": "Buffalo Bills",
+                "price": -105,
+                "point": -10
+              },
+              {
+                "name": "New England Patriots",
+                "price": -115,
+                "point": 10
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": null,
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -110,
+                "point": 43
+              },
+              {
+                "name": "Under",
+                "price": -110,
+                "point": 43
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2fb6d97f-26f8-5baf-9163-fdc6229ff114",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-06T21:25:00Z",
+    "home_team": "Minnesota Vikings",
+    "away_team": "Carolina Panthers",
+    "bookmakers": [
+      {
+        "key": "betus",
+        "title": "BetUS",
+        "last_update": null,
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": null,
+            "outcomes": [
+              {
+                "name": "Carolina Panthers",
+                "price": 235
+              },
+              {
+                "name": "Minnesota Vikings",
+                "price": -280
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": null,
+            "outcomes": [
+              {
+                "name": "Carolina Panthers",
+                "price": -110,
+                "point": 6.5
+              },
+              {
+                "name": "Minnesota Vikings",
+                "price": -110,
+                "point": -6.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": null,
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -110,
+                "point": 44.5
+              },
+              {
+                "name": "Under",
+                "price": -110,
+                "point": 44.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "915022af-ccea-5626-b8f2-d218c000b352",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-07T01:20:00Z",
+    "home_team": "Pittsburgh Steelers",
+    "away_team": "Houston Texans",
+    "bookmakers": [
+      {
+        "key": "betus",
+        "title": "BetUS",
+        "last_update": null,
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": null,
+            "outcomes": [
+              {
+                "name": "Houston Texans",
+                "price": -135
+              },
+              {
+                "name": "Pittsburgh Steelers",
+                "price": 115
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": null,
+            "outcomes": [
+              {
+                "name": "Houston Texans",
+                "price": -120,
+                "point": -2
+              },
+              {
+                "name": "Pittsburgh Steelers",
+                "price": 100,
+                "point": 2
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": null,
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -110,
+                "point": 39.5
+              },
+              {
+                "name": "Under",
+                "price": -110,
+                "point": 39.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6a5a2bef-94eb-512b-9840-8b3499f825ff",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-08T01:15:00Z",
+    "home_team": "Seattle Seahawks",
+    "away_team": "Dallas Cowboys",
+    "bookmakers": [
+      {
+        "key": "betus",
+        "title": "BetUS",
+        "last_update": null,
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": null,
+            "outcomes": [
+              {
+                "name": "Dallas Cowboys",
+                "price": 250
+              },
+              {
+                "name": "Seattle Seahawks",
+                "price": -300
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": null,
+            "outcomes": [
+              {
+                "name": "Dallas Cowboys",
+                "price": -105,
+                "point": 6.5
+              },
+              {
+                "name": "Seattle Seahawks",
+                "price": -115,
+                "point": -6.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": null,
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -115,
+                "point": 51.5
+              },
+              {
+                "name": "Under",
+                "price": -105,
+                "point": 51.5
               }
             ]
           }
