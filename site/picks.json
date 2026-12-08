@@ -1,38 +1,38 @@
 {
-  "generated": "2026-12-02",
-  "week": "Week 13 — 2026 NFL Season",
-  "status": "week_13_editorial_draft_three_straights_two_two_leg_parlays",
-  "source_lines": "User-provided BetUS screenshots, December 2, 2026; static snapshot.",
+  "generated": "2026-12-08",
+  "week": "Week 14 — 2026 NFL Season",
+  "status": "week_14_editorial_draft_three_straights_two_two_leg_parlays",
+  "source_lines": "User-provided BetUS screenshots, December 8, 2026; static snapshot.",
   "methodology": "Three straight selections and two independent two-leg moneyline parlays. Confidence is editorial, not calibrated probability.",
   "picks": [
     {
-      "matchup": "Jacksonville Jaguars at Chicago Bears",
-      "pick": "Jacksonville Jaguars +3.5",
-      "line": "-115",
+      "matchup": "Minnesota Vikings at New England Patriots",
+      "pick": "Minnesota Vikings -5",
+      "line": "-105",
       "type": "spread",
       "confidence": 3,
-      "buzz_score": 3,
-      "analysis": "Jacksonville comes off a 37–20 victory and faces a Chicago defense that surrendered 549 yards against Detroit. Trevor Lawrence and the Jaguars have an opportunity to exploit those defensive vulnerabilities, although Chicago benefits from extra rest and Jacksonville has offensive-line injury concerns. The extra half-point above three is important: a narrow Bears victory by a field goal still covers our selection. Protection up front remains a key concern.",
-      "home": "Chicago Bears",
-      "away": "Jacksonville Jaguars",
-      "homeColor": "#0B162A",
-      "awayColor": "#006778",
+      "buzz_score": 4,
+      "analysis": "Minnesota enters at 9–3 and has won three of four starts with Kirk Cousins, including a 30–17 victory over Carolina. New England upset Buffalo last week, but Drake Maye remains out and Tommy DeVito faces another demanding matchup on short rest. Minnesota has covered four of five road games this season. The five-point spread is slightly shorter than other early market numbers, although New England’s recent resilience makes this far from a certainty.",
+      "home": "New England Patriots",
+      "away": "Minnesota Vikings",
+      "homeColor": "#002244",
+      "awayColor": "#4F2683",
       "current_context": {
         "key_news": [
-          "User-provided BetUS screenshots, December 2, 2026; static snapshot."
+          "User-provided BetUS screenshots, December 8, 2026; static snapshot."
         ],
         "injuries": [
-          "Walker Little and Jarrian Jones out for season; Colston Loveland knee status uncertain."
+          "Maye out; Minnesota defensive injury designations require final confirmation."
         ],
         "starter_status": [
           "Confirm final starters before kickoff."
         ],
         "coaching_notes": [],
         "situational_edge": [
-          "Jacksonville Jaguars +3.5 at -115 or better"
+          "Minnesota Vikings -5 at -105 or better"
         ]
       },
-      "playable_line": "Jacksonville Jaguars +3.5 at -115 or better",
+      "playable_line": "Minnesota Vikings -5 at -105 or better",
       "risks": [
         "Injury uncertainty",
         "Price and matchup risk"
@@ -40,20 +40,20 @@
       "publication_status": "editorial_draft_pending_final_roster_and_price_check"
     },
     {
-      "matchup": "Detroit Lions at Atlanta Falcons",
-      "pick": "Under 55",
-      "line": "-110",
-      "type": "total",
+      "matchup": "Houston Texans at Washington Commanders",
+      "pick": "Houston Texans -2",
+      "line": "-120",
+      "type": "spread",
       "confidence": 3,
       "buzz_score": 3,
-      "analysis": "Detroit brings an explosive offense into Atlanta, but the Falcons average just 19.5 points per game, making 55 a demanding combined total. The Covers projection of 51 also provides a useful comparison with the BetUS number. A game in which Detroit establishes a lead and controls the clock could favor the under. The biggest concern is Detroit's defensive inconsistency, which could allow Atlanta to contribute more scoring than expected.",
-      "home": "Atlanta Falcons",
-      "away": "Detroit Lions",
-      "homeColor": "#A71930",
-      "awayColor": "#0076B6",
+      "analysis": "Houston managed only 10 points against Pittsburgh last week, so this selection depends on an offensive response rather than recent scoring momentum. Washington also lost, allowing 27 points to Tennessee. The BetUS spread requires Houston to win by three rather than cover the larger 3.5-point number reported at another sportsbook. That distinction matters in a potentially tight game, although the -120 price and Houston’s recent offensive struggles limit enthusiasm.",
+      "home": "Washington Commanders",
+      "away": "Houston Texans",
+      "homeColor": "#5A1414",
+      "awayColor": "#03202F",
       "current_context": {
         "key_news": [
-          "User-provided BetUS screenshots, December 2, 2026; static snapshot."
+          "User-provided BetUS screenshots, December 8, 2026; static snapshot."
         ],
         "injuries": [
           "Final injury reports pending."
@@ -63,10 +63,10 @@
         ],
         "coaching_notes": [],
         "situational_edge": [
-          "Under 55 at -110 or better"
+          "Houston Texans -2 at -120 or better"
         ]
       },
-      "playable_line": "Under 55 at -110 or better",
+      "playable_line": "Houston Texans -2 at -120 or better",
       "risks": [
         "Injury uncertainty",
         "Price and matchup risk"
@@ -74,33 +74,33 @@
       "publication_status": "editorial_draft_pending_final_roster_and_price_check"
     },
     {
-      "matchup": "Miami Dolphins at Denver Broncos",
-      "pick": "Miami Dolphins +16.5",
+      "matchup": "Los Angeles Rams at San Francisco 49ers",
+      "pick": "Los Angeles Rams +6",
       "line": "-110",
       "type": "spread",
       "confidence": 3,
-      "buzz_score": 3,
-      "analysis": "Denver is a substantial favorite, but laying more than two touchdowns in a game with a total of only 36 leaves little room for offensive mistakes. BetUS offers Miami +16.5, two points more than the BetMGM spread reported December 1. Even a 16-point Denver victory would cover our selection. Miami's struggling offense and unresolved quarterback availability are the biggest concerns, particularly if turnovers give Denver short fields.",
-      "home": "Denver Broncos",
-      "away": "Miami Dolphins",
-      "homeColor": "#FB4F14",
-      "awayColor": "#008E97",
+      "buzz_score": 4,
+      "analysis": "San Francisco beat the Giants 33–23 last week and sits atop the NFC, while Los Angeles is fighting for a playoff spot after scoring only 10 against Kansas City. The Rams receive six points at BetUS, compared with 4.5 in an early DraftKings snapshot. That additional cushion is meaningful in a divisional matchup, but Los Angeles must improve its offensive execution to stay close against a strong home favorite.",
+      "home": "San Francisco 49ers",
+      "away": "Los Angeles Rams",
+      "homeColor": "#AA0000",
+      "awayColor": "#003594",
       "current_context": {
         "key_news": [
-          "User-provided BetUS screenshots, December 2, 2026; static snapshot."
+          "User-provided BetUS screenshots, December 8, 2026; static snapshot."
         ],
         "injuries": [
-          "Final quarterback and injury status pending."
+          "Final injury reports pending."
         ],
         "starter_status": [
           "Confirm final starters before kickoff."
         ],
         "coaching_notes": [],
         "situational_edge": [
-          "Miami Dolphins +16.5 at -110 or better"
+          "Los Angeles Rams +6 at -110 or better"
         ]
       },
-      "playable_line": "Miami Dolphins +16.5 at -110 or better",
+      "playable_line": "Los Angeles Rams +6 at -110 or better",
       "risks": [
         "Injury uncertainty",
         "Price and matchup risk"
@@ -109,71 +109,69 @@
     }
   ],
   "watchlist": [
-    "Chiefs at Rams: monitor final offensive-line availability; no Thursday selection at current price."
+    "Bills at Packers: monitor injury reports before considering a selection."
   ],
   "review_required": [
-    "Confirm final starters, injuries and current BetUS prices before kickoff.",
-    "Verify screenshot provider attribution before publication."
+    "Confirm final starters, injuries and current BetUS prices before kickoff."
   ],
   "sources": [
-    "User-provided BetUS screenshots, December 2, 2026; static snapshot.",
-    "https://www.covers.com/nfl/ai-predictions-week-13-2026",
-    "https://www.rotowire.com/football/article/nfl-week-13-odds-biggest-line-moves-betting-splits-and-key-injuries-149550",
-    "https://nfllines.com/week/2026/13/",
-    "https://www.chiefs.com/news/week-13-injury-report-chiefs-vs-rams-2026"
+    "User-provided BetUS screenshots, December 8, 2026; static snapshot.",
+    "https://www.si.com/betting/vikings-vs-patriots-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026",
+    "https://www.cbssports.com/nfl/news/nfl-week-14-early-odds-packers-bills-chiefs-bengals-2026/",
+    "https://sports.yahoo.com/nfl/betting/article/nfl-week-14-odds-betting-full-list-of-week-14-spreads-162152308.html"
   ],
   "buzz_note": "Editorial selections; positive expected value has not been established.",
-  "last_reviewed": "2026-12-02",
+  "last_reviewed": "2026-12-08",
   "parlays": [
     {
       "id": "parlay_1",
-      "label": "Sunday moneyline parlay — 49ers + Bengals",
+      "label": "Sunday moneyline parlay — Lions + Panthers",
       "type": "parlay",
       "legs": [
         {
-          "matchup": "San Francisco 49ers at New York Giants",
-          "pick": "San Francisco 49ers moneyline",
-          "line": "-290",
-          "analysis": "San Francisco enters 10–1 and averages 30.5 points per game; road upset remains possible."
+          "matchup": "Tennessee Titans at Detroit Lions",
+          "pick": "Detroit Lions moneyline",
+          "line": "-405",
+          "analysis": "Detroit held Atlanta to 12 points last week."
         },
         {
-          "matchup": "Cincinnati Bengals at Cleveland Browns",
-          "pick": "Cincinnati Bengals moneyline",
-          "line": "-320",
-          "analysis": "Cincinnati has a scoring advantage over Cleveland; monitor Joe Burrow’s ankle."
+          "matchup": "New Orleans Saints at Carolina Panthers",
+          "pick": "Carolina Panthers moneyline",
+          "line": "-245",
+          "analysis": "New Orleans allowed 33 points to Green Bay last week."
         }
       ],
-      "estimated_combined_american_odds": -131,
+      "estimated_combined_american_odds": -132,
       "confidence": 3,
-      "analysis": "San Francisco enters at 10–1 and averages 30.5 points per game, giving the 49ers a strong offensive foundation against the Giants. Cincinnati also holds a scoring advantage over Cleveland, although Joe Burrow's ankle warrants monitoring before kickoff. Taking both teams on the moneyline removes the need to cover spreads of more than six points. Road-game volatility and Cincinnati's quarterback health remain the principal risks to this two-leg combination.",
+      "analysis": "Detroit returns home after holding Atlanta to 12 points, while Tennessee comes off a victory over Washington. Carolina hosts New Orleans after losing to Minnesota, with the Saints also coming off a defeat against Green Bay. Both favorites have home-field advantage, and the moneyline avoids asking Detroit to cover nine points or Carolina to cover 5.5. Tennessee’s recent win and Carolina’s uneven form remain meaningful risks.",
       "publication_status": "editorial_draft_pending_final_roster_and_price_check",
       "risk_note": "Both legs must win. Positive expected value has not been established.",
-      "odds_source": "User-provided BetUS screenshots, December 2, 2026; static snapshot."
+      "odds_source": "User-provided BetUS screenshots, December 8, 2026; static snapshot."
     },
     {
       "id": "parlay_2",
-      "label": "Sunday moneyline parlay — Lions + Vikings",
+      "label": "Sunday–Monday moneyline parlay — Seahawks + Jaguars",
       "type": "parlay",
       "legs": [
         {
-          "matchup": "Detroit Lions at Atlanta Falcons",
-          "pick": "Detroit Lions moneyline",
-          "line": "-250",
-          "analysis": "Detroit averages 29.4 points versus Atlanta’s 19.5; defensive volatility remains."
+          "matchup": "New York Giants at Seattle Seahawks",
+          "pick": "Seattle Seahawks moneyline",
+          "line": "-330",
+          "analysis": "Seattle beat Dallas 36–10 last week."
         },
         {
-          "matchup": "Carolina Panthers at Minnesota Vikings",
-          "pick": "Minnesota Vikings moneyline",
-          "line": "-280",
-          "analysis": "Minnesota allows 15.9 points per game; Carolina comes off a strong road win."
+          "matchup": "Pittsburgh Steelers at Jacksonville Jaguars",
+          "pick": "Jacksonville Jaguars moneyline",
+          "line": "-300",
+          "analysis": "Jacksonville scored nine points against Chicago last week."
         }
       ],
-      "estimated_combined_american_odds": -111,
+      "estimated_combined_american_odds": -136,
       "confidence": 3,
-      "analysis": "Detroit averages 29.4 points per game compared with Atlanta's 19.5, giving the Lions a meaningful scoring advantage. Minnesota brings a defense allowing just 15.9 points per game into its matchup with Carolina, although the Panthers are coming off a strong road victory. The moneyline approach avoids requiring either favorite to win by a touchdown. Detroit's defensive inconsistency and Carolina's recent momentum are the main concerns, and both legs must win.",
+      "analysis": "Seattle dominated Dallas 36–10 on Monday and now hosts a Giants team that allowed 33 points to San Francisco. Jacksonville returns home after a disappointing nine-point performance against Chicago, while Pittsburgh arrives following a narrow win over Houston. The moneyline removes the need for either home favorite to cover seven points. Seattle’s shorter turnaround and Jacksonville’s recent offensive struggles are the main concerns in this combination.",
       "publication_status": "editorial_draft_pending_final_roster_and_price_check",
       "risk_note": "Both legs must win. Positive expected value has not been established.",
-      "odds_source": "User-provided BetUS screenshots, December 2, 2026; static snapshot."
+      "odds_source": "User-provided BetUS screenshots, December 8, 2026; static snapshot."
     }
   ]
 }
