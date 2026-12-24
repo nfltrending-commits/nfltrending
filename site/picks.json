@@ -1,106 +1,106 @@
 {
-  "generated": "2026-12-14",
-  "week": "Week 15 — 2026 NFL Season",
-  "status": "week_15_provisional",
-  "source_lines": "MyBookie screenshots supplied December 14, 2026; additional individual prices from earlier cross-book comparison, not independently refreshed.",
-  "methodology": "Three straight selections and two two-leg moneyline parlays; cross-book price comparison. Confidence is editorial, not calibrated.",
+  "generated": "2026-12-23",
+  "week": "Week 16 — 2026 NFL Season",
+  "status": "provisional",
+  "source_lines": "User-provided BetUS screenshots, December 23, 2026; static snapshot.",
+  "methodology": "Three straight selections and two independent two-leg moneyline parlays. Cross-market comparison; editorial confidence is not calibrated probability.",
   "picks": [
     {
-      "matchup": "Chicago Bears at Buffalo Bills",
-      "pick": "Chicago Bears +3",
+      "matchup": "Buffalo Bills at Denver Broncos",
+      "pick": "Denver Broncos +3",
+      "line": "-105",
+      "type": "spread",
+      "confidence": 3,
+      "buzz_score": 4,
+      "analysis": "Denver hosts Buffalo in a matchup between two AFC contenders. The Broncos have been unbeaten at home this season, but Buffalo has won nine of its last ten games and presents a serious offensive challenge. BetUS offers Denver +3 at -105, a useful price improvement over standard -110 juice. A three-point loss would push. Denver’s reliance on narrow victories remains a significant concern.",
+      "home": "Denver Broncos",
+      "away": "Buffalo Bills",
+      "homeColor": "#FB4F14",
+      "awayColor": "#00338D",
+      "current_context": {
+        "key_news": [
+          "User-provided BetUS screenshots, December 23, 2026; static snapshot."
+        ],
+        "injuries": [
+          "Final reports pending."
+        ],
+        "starter_status": [
+          "Confirm starters."
+        ],
+        "coaching_notes": [],
+        "situational_edge": [
+          "Denver Broncos +3 at -105 or better"
+        ]
+      },
+      "playable_line": "Denver Broncos +3 at -105 or better",
+      "risks": [
+        "Price movement",
+        "Injury uncertainty"
+      ],
+      "publication_status": "provisional"
+    },
+    {
+      "matchup": "Los Angeles Rams at Seattle Seahawks",
+      "pick": "Los Angeles Rams +3.5",
+      "line": "-115",
+      "type": "spread",
+      "confidence": 3,
+      "buzz_score": 4,
+      "analysis": "The Rams enter this divisional matchup after beating Dallas, while Seattle has won five of its last six games. The spread has moved toward Los Angeles from an earlier Seattle -5 reference, reducing the available cushion. BetUS still offers the Rams more than a field goal, which matters in a game with a total of 40. Seattle’s recent form and the extra juice are important risks.",
+      "home": "Seattle Seahawks",
+      "away": "Los Angeles Rams",
+      "homeColor": "#002244",
+      "awayColor": "#003594",
+      "current_context": {
+        "key_news": [
+          "User-provided BetUS screenshots, December 23, 2026; static snapshot."
+        ],
+        "injuries": [
+          "Final reports pending."
+        ],
+        "starter_status": [
+          "Confirm starters."
+        ],
+        "coaching_notes": [],
+        "situational_edge": [
+          "Los Angeles Rams +3.5 at -115 or better"
+        ]
+      },
+      "playable_line": "Los Angeles Rams +3.5 at -115 or better",
+      "risks": [
+        "Price movement",
+        "Injury uncertainty"
+      ],
+      "publication_status": "provisional"
+    },
+    {
+      "matchup": "Jacksonville Jaguars at Dallas Cowboys",
+      "pick": "Dallas Cowboys +4",
       "line": "-110",
       "type": "spread",
       "confidence": 3,
-      "buzz_score": 3,
-      "analysis": "Chicago receives three points against Buffalo, rather than the shorter 2.5 reported elsewhere. The key number matters because a three-point defeat would push instead of lose. Chicago’s defensive efficiency provides a rationale for keeping the matchup competitive, although Buffalo’s offensive strength and home advantage remain significant risks. The selection depends on retaining the full three points.",
-      "home": "Buffalo Bills",
-      "away": "Chicago Bears",
-      "homeColor": "#00338D",
-      "awayColor": "#0B162A",
+      "buzz_score": 4,
+      "analysis": "Dallas receives four points at home against Jacksonville, compared with earlier market references of 3.5. That extra half-point provides a push rather than a loss if Jacksonville wins by exactly four. Jacksonville enters with the stronger record, and the high total suggests considerable scoring potential on both sides. Dallas must improve on its recent defensive performance against the Rams. The selection is price-sensitive rather than a prediction of an outright upset.",
+      "home": "Dallas Cowboys",
+      "away": "Jacksonville Jaguars",
+      "homeColor": "#003594",
+      "awayColor": "#006778",
       "current_context": {
         "key_news": [
-          "MyBookie screenshots supplied December 14, 2026; additional individual prices from earlier cross-book comparison, not independently refreshed."
+          "User-provided BetUS screenshots, December 23, 2026; static snapshot."
         ],
         "injuries": [
-          "Final injury reports pending."
+          "Final reports pending."
         ],
         "starter_status": [
           "Confirm starters."
         ],
         "coaching_notes": [],
         "situational_edge": [
-          "Chicago Bears +3 at -110 or better (MyBookie)"
+          "Dallas Cowboys +4 at -110 or better"
         ]
       },
-      "playable_line": "Chicago Bears +3 at -110 or better (MyBookie)",
-      "risks": [
-        "Price movement",
-        "Injury uncertainty"
-      ],
-      "publication_status": "provisional"
-    },
-    {
-      "matchup": "Seattle Seahawks at Philadelphia Eagles",
-      "pick": "Seattle Seahawks -9.5",
-      "line": "-114",
-      "type": "spread",
-      "confidence": 3,
-      "buzz_score": 3,
-      "analysis": "Seattle’s defensive efficiency is the basis for this selection against Philadelphia. The earlier BetRivers quote of -9.5 is materially different from MyBookie’s -12, especially around the key margin of ten. Philadelphia’s quarterback availability needs confirmation before kickoff. This is a price-sensitive selection, and the larger MyBookie spread is not an equivalent substitute.",
-      "home": "Philadelphia Eagles",
-      "away": "Seattle Seahawks",
-      "homeColor": "#004C54",
-      "awayColor": "#002244",
-      "current_context": {
-        "key_news": [
-          "MyBookie screenshots supplied December 14, 2026; additional individual prices from earlier cross-book comparison, not independently refreshed."
-        ],
-        "injuries": [
-          "Final injury reports pending."
-        ],
-        "starter_status": [
-          "Confirm starters."
-        ],
-        "coaching_notes": [],
-        "situational_edge": [
-          "Seattle Seahawks -9.5 at -114 or better (BetRivers)"
-        ]
-      },
-      "playable_line": "Seattle Seahawks -9.5 at -114 or better (BetRivers)",
-      "risks": [
-        "Price movement",
-        "Injury uncertainty"
-      ],
-      "publication_status": "provisional"
-    },
-    {
-      "matchup": "Cleveland Browns at New York Giants",
-      "pick": "Cleveland Browns +2.5",
-      "line": "+100",
-      "type": "spread",
-      "confidence": 3,
-      "buzz_score": 3,
-      "analysis": "Cleveland’s defensive profile offers a rationale for a competitive game against New York. MyBookie’s total of 39.5 suggests a relatively low-scoring matchup, where each point can matter. The earlier Fanatics even-money quote improves the payout relative to MyBookie’s -105 at the same spread. Quarterback availability and the risk of a three-point defeat remain important considerations.",
-      "home": "New York Giants",
-      "away": "Cleveland Browns",
-      "homeColor": "#0B2265",
-      "awayColor": "#311D00",
-      "current_context": {
-        "key_news": [
-          "MyBookie screenshots supplied December 14, 2026; additional individual prices from earlier cross-book comparison, not independently refreshed."
-        ],
-        "injuries": [
-          "Final injury reports pending."
-        ],
-        "starter_status": [
-          "Confirm starters."
-        ],
-        "coaching_notes": [],
-        "situational_edge": [
-          "Cleveland Browns +2.5 at +100 or better (Fanatics)"
-        ]
-      },
-      "playable_line": "Cleveland Browns +2.5 at +100 or better (Fanatics)",
+      "playable_line": "Dallas Cowboys +4 at -110 or better",
       "risks": [
         "Price movement",
         "Injury uncertainty"
@@ -109,66 +109,69 @@
     }
   ],
   "watchlist": [
-    "Jacksonville at Houston: markets locked in supplied screenshot."
+    "Houston at Philadelphia: pass on Under 35.5 after earlier 37.5 reference."
   ],
   "review_required": [
-    "Confirm prices, injury reports and remaining schedule before kickoff. Seattle exposure overlaps straight and parlay."
+    "Confirm final injuries, starters and live BetUS prices before kickoff."
   ],
   "sources": [
-    "MyBookie screenshots supplied December 14, 2026; additional individual prices from earlier cross-book comparison, not independently refreshed."
+    "User-provided BetUS screenshots, December 23, 2026; static snapshot.",
+    "https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/",
+    "https://www.sportsbookreview.com/picks/nfl/week-16-odds-betting-lines-2026/",
+    "https://www.foxnews.com/outkick-betting/follow-money-nfl-week-16-midweek-betting-report-line-movements-weather-watch"
   ],
-  "buzz_note": "Provisional editorial selections; positive expected value not established.",
-  "last_reviewed": "2026-12-14",
+  "buzz_note": "Editorial selections; positive expected value has not been established.",
+  "last_reviewed": "2026-12-23",
   "parlays": [
     {
       "id": "parlay_1",
-      "label": "Moneyline parlay — San Francisco 49ers + Seattle Seahawks",
+      "label": "Moneyline parlay — Cincinnati Bengals + Minnesota Vikings",
       "type": "parlay",
       "legs": [
         {
-          "matchup": "San Francisco 49ers at Los Angeles Chargers",
-          "pick": "San Francisco 49ers moneyline",
-          "line": "-725",
-          "analysis": "Market favorite; final price and lineup confirmation pending."
+          "matchup": "Cincinnati Bengals at Indianapolis Colts",
+          "pick": "Cincinnati Bengals moneyline",
+          "line": "-350",
+          "analysis": "Market favorite; confirm final lineup and price."
         },
         {
-          "matchup": "Seattle Seahawks at Philadelphia Eagles",
-          "pick": "Seattle Seahawks moneyline",
-          "line": "-500",
-          "analysis": "Market favorite; final price and lineup confirmation pending."
+          "matchup": "Washington Commanders at Minnesota Vikings",
+          "pick": "Minnesota Vikings moneyline",
+          "line": "-300",
+          "analysis": "Market favorite; confirm final lineup and price."
         }
       ],
-      "estimated_combined_american_odds": -274,
+      "estimated_combined_american_odds": -140,
       "confidence": 3,
-      "analysis": "San Francisco and Seattle are substantial market favorites. Their respective offensive and defensive efficiency profiles support the matchup rationale, but both road teams must win outright. The combined price is an estimate from the earlier individual BetUS quotes, not a verified parlay offer. Seattle also appears in the straight-pick card, increasing correlated exposure.",
+      "analysis": "Cincinnati visits Indianapolis while Minnesota hosts Washington in Saturday’s doubleheader. Both are seven-point or larger favorites at BetUS, and the moneyline avoids the need to cover those spreads. Cincinnati’s heavy defeat against Carolina last week is a warning against treating the matchup as automatic. Minnesota also lost a close divisional game. Both teams must win outright, and the combined price leaves limited room for error.",
       "publication_status": "provisional",
       "risk_note": "Both legs must win; positive expected value not established.",
-      "odds_source": "BetUS; MyBookie screenshots supplied December 14, 2026; additional individual prices from earlier cross-book comparison, not independently refreshed."
+      "odds_source": "User-provided BetUS screenshots, December 23, 2026; static snapshot."
     },
     {
       "id": "parlay_2",
-      "label": "Moneyline parlay — Green Bay Packers + Tampa Bay Buccaneers",
+      "label": "Moneyline parlay — Los Angeles Chargers + Detroit Lions",
       "type": "parlay",
       "legs": [
         {
-          "matchup": "Miami Dolphins at Green Bay Packers",
-          "pick": "Green Bay Packers moneyline",
-          "line": "-952",
-          "analysis": "Market favorite; final price and lineup confirmation pending."
+          "matchup": "Los Angeles Chargers at Miami Dolphins",
+          "pick": "Los Angeles Chargers moneyline",
+          "line": "-225",
+          "analysis": "Market favorite; confirm final lineup and price."
         },
         {
-          "matchup": "New Orleans Saints at Tampa Bay Buccaneers",
-          "pick": "Tampa Bay Buccaneers moneyline",
-          "line": "-329",
-          "analysis": "Market favorite; final price and lineup confirmation pending."
+          "matchup": "New York Giants at Detroit Lions",
+          "pick": "Detroit Lions moneyline",
+          "line": "-260",
+          "analysis": "Market favorite; confirm final lineup and price."
         }
       ],
-      "estimated_combined_american_odds": -227,
+      "estimated_combined_american_odds": -100,
       "confidence": 3,
-      "analysis": "Green Bay and Tampa Bay are home favorites against Miami and New Orleans respectively. The moneyline avoids requiring either team to cover a sizable spread. The combination is heavily priced, however, and one upset defeats both legs. The quoted individual MyBookie prices imply a modest payout relative to the amount risked.",
+      "analysis": "The Chargers travel to Miami and Detroit hosts the Giants on Monday night. Miami scored only seven points against Green Bay last week, while Detroit defeated Minnesota in a close divisional matchup. The moneyline avoids asking either favorite to cover a multi-point spread. Detroit faces a Giants team with a winning record, and the Chargers must win on the road. Both outcomes are required for the parlay to cash.",
       "publication_status": "provisional",
       "risk_note": "Both legs must win; positive expected value not established.",
-      "odds_source": "MyBookie; MyBookie screenshots supplied December 14, 2026; additional individual prices from earlier cross-book comparison, not independently refreshed."
+      "odds_source": "User-provided BetUS screenshots, December 23, 2026; static snapshot."
     }
   ]
 }
